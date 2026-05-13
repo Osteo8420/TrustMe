@@ -1,0 +1,39 @@
+[
+  {
+    "id": "exec_001",
+    "agentId": "agt_01j1b3abc",
+    "taskType": "answer_support_tickets",
+    "timestamp": "2026-05-10T14:22:00Z",
+    "success": true,
+    "latencyMs": 1200,
+    "estimatedCost": 0.032,
+    "policyViolationsCount": 0,
+    "benchmarkReference": "benchmark_support_2026",
+    "verifierStatus": "verified",
+    "anonymizedTraceRef": "sha256:abc123def456"
+  },
+  {
+    "id": "exec_002",
+    "agentId": "agt_01j1b3abc",
+    "taskType": "classify_ticket",
+    "timestamp": "2026-05-11T09:10:00Z",
+    "success": true,
+    "latencyMs": 850,
+    "estimatedCost": 0.018,
+    "policyViolationsCount": 0,
+    "verifierStatus": "verified",
+    "anonymizedTraceRef": "sha256:def789ghi012"
+  },
+  {
+    "id": "exec_003",
+    "agentId": "agt_01j1b3abc",
+    "taskType": "answer_support_tickets",
+    "timestamp": "2026-05-12T16:45:00Z",
+    "success": false,
+    "latencyMs": 5200,
+    "estimatedCost": 0.071,
+    "policyViolationsCount": 1,
+    "verifierStatus": "pending",
+    "anonymizedTraceRef": "sha256:ghi345jkl678"
+  }
+]

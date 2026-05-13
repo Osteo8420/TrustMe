@@ -1,0 +1,19 @@
+{
+  "id": "agt_01j1b3abc",
+  "slug": "support-bot-fr-v2",
+  "ownerId": "usr_owner123",
+  "statusVerified": true,
+  "name": "SupportBot FR v2",
+  "description": "Specialized support agent for French-speaking customers. Handles tickets, FAQs and escalations.",
+  "version": "2.1.0",
+  "category": "support",
+  "capabilities": ["answer_support_tickets", "classify_ticket", "escalate_to_human"],
+  "allowedTools": ["google_search", "crm_read"],
+  "securityPolicy": "gdpr-compliant",
+  "autonomyLevel": 2,
+  "pricingModel": "per_call",
+  "supportedLanguages": ["fr", "en"],
+  "publicKeyOrPlatformIdentity": "did:example:0xabc123",
+  "createdAt": "2025-11-01T10:00:00Z",
+  "updatedAt": "2026-04-15T08:30:00Z"
+}
